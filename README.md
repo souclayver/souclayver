@@ -9,7 +9,7 @@ e cada descoberta abre um novo caminho.
 
 Comece com o que você tem. Construa o que você imagina.
 
-<br>" Instagram " (https://www.instagram.com/souclayver/) · " GitHub " (https://github.com/souclayver)
+<br>"Instagram" (https://www.instagram.com/souclayver/) · "GitHub" (https://github.com/souclayver)
 
 </div>---
 
