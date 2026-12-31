@@ -1,21 +1,32 @@
-<div align="center">SOUCLAYVER
 
-Aprender. Experimentar. Construir.
+<div align="center">
 
-Um espaço onde o conhecimento ganha forma
+<h1>SOUCLAYVER</h1>
+
+### Aprender. Experimentar. Construir.
+
+Um espaço onde o conhecimento ganha forma  
 e cada descoberta abre um novo caminho.
 
-<br>BUILD IN THE CAVE.
+<br>
 
-Comece com o que você tem. Construa o que você imagina.
+<h2>BUILD IN THE CAVE.</h2>
 
-<br>"Instagram" (https://www.instagram.com/souclayver/) · "GitHub" (https://github.com/souclayver)
+*Comece com o que você tem. Construa o que você imagina.*
 
-</div>---
+<br>
 
-◈ Sobre a Souclayver
+<a href="https://www.instagram.com/souclayver/">Instagram</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/souclayver">GitHub</a>
 
-A Souclayver é um espaço dedicado à tecnologia, ao aprendizado e ao compartilhamento de conhecimento.
+</div>
+
+---
+
+## ◈ Sobre a Souclayver
+
+A **Souclayver** é um espaço dedicado à tecnologia, ao aprendizado e ao compartilhamento de conhecimento.
 
 A proposta é simples: aprender enquanto compartilha, experimentar enquanto descobre e transformar conhecimento em prática.
 
@@ -25,27 +36,32 @@ Mais do que apresentar respostas, a ideia é compartilhar caminhos que possam aj
 
 ---
 
-⛺ Build in the Cave
+## ⛺ Build in the Cave
 
-<div align="center">Não espere ter tudo para começar.
+<div align="center">
 
-</div>Nem todo projeto nasce em um laboratório equipado. Às vezes, as melhores ideias começam em condições limitadas.
+### Não espere ter tudo para começar.
 
-Inspirado na ideia de construir algo extraordinário dentro de uma caverna, com poucos recursos e muita criatividade, o conceito Build in the Cave representa a essência deste projeto.
+</div>
+
+Nem todo projeto nasce em um laboratório equipado. Às vezes, as melhores ideias começam em condições limitadas.
+
+Inspirado na ideia de construir algo extraordinário dentro de uma caverna, com poucos recursos e muita criatividade, o conceito **Build in the Cave** representa a essência deste projeto.
 
 A construção começa com o que está disponível: um celular, acesso ao conhecimento, criatividade e vontade de aprender.
 
 Não se trata de ignorar as dificuldades, mas de não permitir que a falta de recursos seja o motivo para nunca começar.
 
-Construir primeiro. Evoluir durante o caminho.
+> **Construir primeiro. Evoluir durante o caminho.**
 
 ---
 
-
 ## ◈ O que acontece por aqui?
 
+Aqui, o aprendizado se transforma em descobertas, experiências e conhecimento compartilhado.
+
 | Área | O que compartilhamos |
-|---|---|
+|:---|:---|
 | **Tecnologia** | Conceitos, curiosidades e descobertas. |
 | **Aprendizado** | Estudos, pesquisas e conhecimentos adquiridos. |
 | **Programação** | Exercícios, experiências e projetos. |
@@ -53,10 +69,9 @@ Construir primeiro. Evoluir durante o caminho.
 | **Experimentos** | Tentativas, erros, soluções e novas ideias. |
 | **Projetos** | Ideias que saem do papel e ganham forma. |
 
-
 ---
 
-◈ Aprender também é compartilhar
+## ◈ Aprender também é compartilhar
 
 A Souclayver não é um espaço construído a partir da ideia de saber tudo.
 
@@ -68,7 +83,7 @@ Acreditamos que compartilhar o que estamos aprendendo também faz parte de apren
 
 ---
 
-◈ O que nos move
+## ◈ O que nos move
 
 - Começar mesmo com recursos limitados.
 - Aprender fazendo, não apenas observando.
@@ -79,16 +94,24 @@ Acreditamos que compartilhar o que estamos aprendendo também faz parte de apren
 
 ---
 
-<div align="center">A construção está só começando.
+<div align="center">
 
-Cada ideia é uma possibilidade.
-Cada tentativa é uma experiência.
+## A construção está só começando.
+
+Cada ideia é uma possibilidade.  
+Cada tentativa é uma experiência.  
 Cada aprendizado é mais um passo.
 
-<br>SOUCLAYVER
+<br>
 
-Build in the Cave · Moldando caminhos.
+<h2>SOUCLAYVER</h2>
 
-<br>" Acompanhe no Instagram " (https://www.instagram.com/souclayver/)
+*Build in the Cave · Moldando caminhos.*
+
+<br>
+
+<a href="https://www.instagram.com/souclayver/">
+Acompanhe no Instagram
+</a>
 
 </div>
