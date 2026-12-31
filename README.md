@@ -41,15 +41,18 @@ Construir primeiro. Evoluir durante o caminho.
 
 ---
 
-◈ O que acontece por aqui?
 
-Área| O que compartilhamos
-Tecnologia| Conceitos, curiosidades e descobertas.
-Aprendizado| Estudos, pesquisas e conhecimentos adquiridos.
-Programação| Exercícios, experiências e projetos.
-Guias e recursos| Materiais, ferramentas e oportunidades acessíveis.
-Experimentos| Tentativas, erros, soluções e novas ideias.
-Projetos| Ideias que saem do papel e ganham forma.
+## ◈ O que acontece por aqui?
+
+| Área | O que compartilhamos |
+|---|---|
+| **Tecnologia** | Conceitos, curiosidades e descobertas. |
+| **Aprendizado** | Estudos, pesquisas e conhecimentos adquiridos. |
+| **Programação** | Exercícios, experiências e projetos. |
+| **Guias e recursos** | Materiais, ferramentas e oportunidades acessíveis. |
+| **Experimentos** | Tentativas, erros, soluções e novas ideias. |
+| **Projetos** | Ideias que saem do papel e ganham forma. |
+
 
 ---
 
